@@ -1,4 +1,4 @@
-# README.md
+##
 # Lucas Souza | Software Developer & SAP Specialist in Training 👋
 
 Atualmente graduando em **Análise e Desenvolvimento de Sistemas**, com foco em arquitetura de sistemas e desenvolvimento de soluções empresariais. Especializando-me no ecossistema **SAP (ABAP/4 & S/4HANA)**, com sólida base em lógica de programação, modelagem de dados e integração de sistemas.
